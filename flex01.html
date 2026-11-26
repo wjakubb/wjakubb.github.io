@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        .rodzic{
+            display: flex;
+        }
+        .pol{
+            width: 50%;
+            margin: 5px;
+            padding: 5px;
+            background-color: aliceblue;
+        }
+        .p{
+             margin: 5px;
+            padding: 5px;
+            background-color: aliceblue;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <form method="POST" action="wynik.php">
+    <section class="rodzic">
+        <section class="pol">
+            <label for="im">Imię</label>
+            <br>
+            <input type="text" id="im" name="imie"/>
+        </section>
+        <section class="pol">
+            <label for="im">Nazwisko</label>
+            <br>
+            <input type="text" id="na" name="nazwisko"/>
+        </section>
+    </section>
+    <section class="rodzic">
+        <section class="p">
+        <label for="login">Login</label>
+        <br>
+        <input type="text" id="login" name="login">
+        </section>
+    </section>
+        <section class="rodzic">
+        <section class="pol">
+            <label for="pass1">Hasło</label>
+            <br>
+            <input type="password" id="pass1" name="haslo"/>
+        </section>
+        <section class="pol">
+            <label for="pass2">Powtórz hasło</label>
+            <br>
+            <input type="password" id="pass2" name="p haslo"/>
+        </section>
+    </section>
+        <section class="rodzic">
+        <section class="pol">
+            <label for="select">Grupy wiekowe</label>
+            <br>
+            <select id="select" name="grupy">
+                <option>18-25</option>
+                <option>26-37</option>
+                <option>38-49</option>
+                <option>50+</option>
+            </select>
+        </section>
+        <section class="pol">
+            <label for="plec">Płeć</label>
+            <br>
+            <input type="radio" id="plec" value="m"> M
+            <input type="radio" id="plec" value="k"> K
+            <input type="radio" id="plec" value="nie"> Nie chcę podawać
+        </section>
+        </section>
+        <section class="rodzic">
+            <section class="p">
+                <input type="checkbox" id="sms">
+                <label for="sms">Zgoda na sms</label>
+                <br>
+                <input type="checkbox" id="email">
+                <label for="email">Zgoda na email</label>
+            </section>
+        </section>
+        <section class="rodzic">
+            <section class="p">
+                <button> Wyślij</button>
+            </section>
+        </section>
+    </section>
+    </form>
+</body>
+</html>
